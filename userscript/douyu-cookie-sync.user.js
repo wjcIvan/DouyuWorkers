@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         斗鱼 Cookie 同步（DouyuWorker）
 // @namespace    https://github.com/
-// @version      1.2.4
-// @description  每 24 小时把斗鱼 Cookie 同步到私有仓库 .github/douyu_cookie.txt，供 GitHub Actions 读取
+// @version      1.2.5
+// @description  每 1 小时把斗鱼 Cookie 同步到私有仓库 .github/douyu_cookie.txt，供 GitHub Actions 读取
 // @match        https://www.douyu.com/*
 // @grant        GM_cookie
 // @grant        GM_getValue
@@ -16,7 +16,7 @@
   'use strict'
 
   const COOKIE_FILE_PATH = '.github/douyu_cookie.txt'
-  const AUTO_SYNC_INTERVAL_HOURS = 24
+  const AUTO_SYNC_INTERVAL_HOURS = 1
   const REQUIRED_COOKIE_KEYS = ['acf_uid', 'acf_auth', 'acf_stk', 'dy_did']
   const SIGNATURE_COOKIE_KEYS = ['acf_uid', 'acf_auth', 'acf_stk', 'acf_ltkid', 'dy_did']
 
